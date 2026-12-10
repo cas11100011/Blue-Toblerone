@@ -1,5 +1,5 @@
 # Blue-Toblerone
-This repository is of the Blue Toblerone group for their ECE 111 final project.
+This repository is of the Blue Toblerone group for their ECE 111 final project — "KAYANON".
 
 A terminal app for USeP students: Pomodoro timer & study logs, calendar and
 project/event itinerary, budget tracker, and sleep & burnout tracker.
