@@ -1,0 +1,51 @@
+{
+  "profile": {
+    "age": 18,
+    "ringtone": "Rapid Chime"
+  },
+  "courses": [
+    "ece111",
+    "natsci"
+  ],
+  "study_sessions": [
+    {
+      "date": "2026-11-27",
+      "course": "ece111",
+      "focus_min": 1.0
+    },
+    {
+      "date": "2026-11-27",
+      "course": "natsci",
+      "focus_min": 30.0
+    }
+  ],
+  "calendar": [],
+  "projects": [],
+  "events": [],
+  "budget": {
+    "allowance": 0.0,
+    "expenses": []
+  },
+  "sleep_logs": [
+    {
+      "date": "2026-11-27",
+      "sleep": "22:30",
+      "wake": "08:30",
+      "hours": 10.0
+    }
+  ],
+  "relax_logs": [
+    {
+      "date": "2026-11-27",
+      "activity": "scroll",
+      "minutes": 30.0
+    }
+  ],
+  "wellness": [
+    {
+      "date": "2026-11-27",
+      "stress": 4,
+      "burnout": 4
+    }
+  ]
+}
